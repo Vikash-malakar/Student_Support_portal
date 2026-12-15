@@ -1,0 +1,14 @@
+Django>=5.2,<6.0
+djangorestframework>=3.15,<4.0
+djangorestframework-simplejwt>=5.4,<6.0
+django-cors-headers>=4.4,<5.0
+python-dotenv>=1.0,<2.0
+whitenoise>=6.7,<7.0
+dj-database-url>=2.2,<4.0
+# Used only on Linux hosting
+gunicorn>=23.0
+# Used only when DATABASE_URL points to PostgreSQL
+psycopg[binary]>=3.2,<4.0
+# Used only when a department has a Google Sheet configured
+google-api-python-client>=2.100,<3.0
+google-auth>=2.23,<3.0
